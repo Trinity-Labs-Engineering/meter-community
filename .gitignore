@@ -1,0 +1,5 @@
+/build/
+/build-arm64/
+/.vscode/
+__pycache__/
+*.py[cod]

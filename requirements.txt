@@ -1,0 +1,27 @@
+# System dependencies used by this project.
+# Install these through init.sh; this file is intentionally human-readable
+# because the dependencies are native packages, not Python packages.
+
+[common]
+git
+cmake >= 3.22
+ninja
+pkg-config
+C++17 compiler
+Python 3 (standard library only, for meter_monitor.py)
+JUCE (from https://github.com/juce-framework/JUCE.git)
+cpp-httplib (from https://github.com/yhirose/cpp-httplib.git)
+
+[arch]
+base-devel
+jack2
+guitarix (optional, for the requested Guitarix test setup)
+
+[debian]
+build-essential
+libjack-jackd2-dev
+guitarix (optional, for the requested Guitarix test setup)
+
+[macos]
+Xcode Command Line Tools
+jack2
